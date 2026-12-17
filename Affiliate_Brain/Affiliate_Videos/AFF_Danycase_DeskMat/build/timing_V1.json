@@ -1,0 +1,223 @@
+{
+  "duration": 21.74,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "img": "texture",
+      "chip": "TRƯỢT CHUỘT · LẠNH TAY?",
+      "chip_bg": [
+        122,
+        184,
+        255,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c1_annoyed",
+          "x0": 320,
+          "x1": 540,
+          "y0": 1245,
+          "y1": 1225,
+          "scale": 0.98,
+          "shake": true
+        }
+      ]
+    },
+    {
+      "start": 3.56,
+      "end": 5.93,
+      "img": "hero",
+      "chip": "ĐỔI SANG DANYCASE",
+      "chip_bg": [
+        255,
+        198,
+        66,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c1_amazed",
+          "x0": 540,
+          "x1": 540,
+          "y0": 1255,
+          "y1": 1215,
+          "scale": 1.02
+        }
+      ]
+    },
+    {
+      "start": 5.93,
+      "end": 10.81,
+      "img": "felt3mm",
+      "chip": "MẶT NỈ DÀY 3MM · ÊM TAY",
+      "chip_bg": [
+        255,
+        198,
+        66,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c1_amazed",
+          "x0": 540,
+          "x1": 560,
+          "y0": 1215,
+          "y1": 1225,
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "start": 10.81,
+      "end": 15.22,
+      "img": "dots",
+      "chip": "CHẤM BI CHỐNG TRƯỢT",
+      "chip_bg": [
+        118,
+        224,
+        178,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c1_inspect",
+          "x0": 680,
+          "x1": 540,
+          "y0": 1225,
+          "y1": 1215,
+          "scale": 1.02
+        }
+      ]
+    },
+    {
+      "start": 15.22,
+      "end": 18.27,
+      "img": "colors",
+      "chip": "3 TÔNG: XÁM SÁNG · XÁM · XÁM ĐEN",
+      "chip_bg": [
+        224,
+        232,
+        248,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c1_colors",
+          "x0": 380,
+          "x1": 540,
+          "y0": 1220,
+          "y1": 1220,
+          "scale": 0.98
+        }
+      ]
+    },
+    {
+      "start": 18.27,
+      "end": 21.74,
+      "img": "hero",
+      "chip": "NÂNG CẤP GÓC LÀM VIỆC",
+      "chip_bg": [
+        255,
+        118,
+        48,
+        255
+      ],
+      "cta": true,
+      "balls": [
+        {
+          "pose": "c1_cart",
+          "x0": 540,
+          "x1": 540,
+          "y0": 1230,
+          "y1": 1210,
+          "scale": 1.02
+        }
+      ]
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.32,
+      "text": "Ngồi làm việc lâu mà tay lạnh ngắt,"
+    },
+    {
+      "start": 1.67,
+      "end": 3.15,
+      "text": "chuột cứ trượt trên mặt bàn trơn bóng hả?"
+    },
+    {
+      "start": 3.56,
+      "end": 5.62,
+      "text": "Đổi qua tấm lót bàn nỉ DANYCASE này là khác hẳn liền."
+    },
+    {
+      "start": 5.93,
+      "end": 8.22,
+      "text": "Bề mặt nỉ dày 3mm siêu mềm, mịn,"
+    },
+    {
+      "start": 8.45,
+      "end": 10.37,
+      "text": "êm cổ tay và không còn lạnh tay nữa."
+    },
+    {
+      "start": 10.81,
+      "end": 12.99,
+      "text": "Lật mặt dưới lên nè, dày đặc hạt chấm bi chống trượt,"
+    },
+    {
+      "start": 13.2,
+      "end": 14.9,
+      "text": "bám chắc mặt bàn xê dịch không nổi."
+    },
+    {
+      "start": 15.22,
+      "end": 17.94,
+      "text": "Có đủ 3 tông dễ phối: xám sáng, xám và xám đen."
+    },
+    {
+      "start": 18.27,
+      "end": 19.45,
+      "text": "Gọn gàng hẳn góc làm việc luôn,"
+    },
+    {
+      "start": 19.71,
+      "end": 21.74,
+      "text": "bấm giỏ hàng bên dưới xem kích thước hợp bàn bạn nha."
+    }
+  ],
+  "sfx": [
+    [
+      "CHR_01_huh_pop.wav",
+      0.15,
+      0.35
+    ],
+    [
+      "MAP_12_whoosh.wav",
+      3.52,
+      0.32
+    ],
+    [
+      "MAP_14_pop.wav",
+      5.9,
+      0.3
+    ],
+    [
+      "MAP_12_whoosh.wav",
+      10.75,
+      0.3
+    ],
+    [
+      "MAP_14_pop.wav",
+      15.18,
+      0.3
+    ],
+    [
+      "MAP_18_ding.wav",
+      19.65,
+      0.35
+    ]
+  ]
+}

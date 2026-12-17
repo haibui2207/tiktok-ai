@@ -131,3 +131,16 @@
 ## Cong thuc Chong SFX (Layering)
 - **Mo ban do:** `MAP_01` + `MAP_12` + `HIT_01 (nhe)`
 - **Phuc kich / Lat keo:** `HIT_11` + `CHR_01` + `ANC_03`
+
+## Mapping SFX mặc định cho từng Motion Overlay (`OVL_*`)
+| Loại Overlay / Sự kiện | Mã SFX mặc định | File có sẵn trong `Assets_Library/SFX/` | Mức dB gợi ý |
+| :--- | :--- | :--- | :--- |
+| `OVL_Stat_Badge` (bật thẻ số liệu) | `MAP_14` | `MAP_14_pop.wav` | `-18` đến `-16 dB` |
+| `OVL_Radar_Pulse` (quét radar / khoanh vùng) | `MOD_12` | `MOD_12_radar_ping.wav` | `-16` đến `-14 dB` |
+| `OVL_Route_Arrow` (vẽ mũi tên / đường tiến quân) | `MAP_03` / `MAP_12` | `MAP_03_draw.wav`, `MAP_12_whoosh.wav` | `-17` đến `-14 dB` |
+| `OVL_Blast_Flash` (chớp nổ / va chạm lớn) | `HIT_07` / `MOD_05` | `HIT_07_boom.wav` | `-13` đến `-10 dB` |
+| `OVL_Countdown_Ring` (đếm ngược thời gian) | `TIME_02` / `TIME_01` | `TIME_02_tick_fast.wav`, `TIME_01_tick_slow.wav` | `-18` đến `-16 dB` |
+| `OVL_Quote_Card` (hiện hộp trích dẫn) | `MAP_18` | `MAP_18_ding.wav` | `-16` đến `-14 dB` |
+| Hook mở đầu (0–1s) | `HIT_01` + `MAP_12` | `HIT_01_subdrop.wav`, `MAP_12_whoosh.wav` | `-13` đến `-10 dB` |
+| Đổi hướng / lật kèo | `HIT_11` | `HIT_11_stop_glitch.wav` | `-14` đến `-12 dB` |
+| Ball ngạc nhiên / toát mồ hôi | `CHR_01` / `CHR_06` | `CHR_01_huh_pop.wav`, `CHR_06_sweat_plop.wav` | `-17` đến `-15 dB` |

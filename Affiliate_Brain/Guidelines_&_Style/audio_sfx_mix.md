@@ -17,7 +17,8 @@
 ### Bai Test Chuan (20 giay — Dan vao cac giong de so sanh)
 > "Nam 216 truoc Cong nguyen, tai canh dong Cannae. Voi chi 50.000 quan trong tay, Hannibal van quyet dinh doi dau truc dien voi 86.000 tinh binh La Ma. Mot doi hinh vong cung ky la duoc dung len. Va chi trong dung 1 ngay, de che hung manh nhat Dia Trung Hai nhan lay that bai tham khoc nhat lich su."
 
-- **Giong da chot cho kenh:** `[DIEN TEN GIONG DA CHOT VAO DAY]` | Toc do: `[vd: 1.12x]`
+- **Giọng đã chốt cho kênh:** `Achird (Gemini TTS, vi-VN)` | Tốc độ: `~1.0x–1.05x` (nhịp đều ~19s/đoạn test)
+- **Style prompt cố định (dán nguyên văn khi tạo voice mọi tập):** `Young Southern Vietnamese male narrator (giọng miền Nam Sài Gòn rõ nét), friendly everyday voice, light mid-range pitch, NOT deep, smooth engaging pace.`
 
 ## 2. Nhac nen (BGM) & Ban quyen
 Luu 4 playlist sach ban quyen (Epidemic Sound / Artlist / Pixabay / Suno Commercial) de dang cheo TikTok + Shorts + Reels khong bi tat tieng:
@@ -32,3 +33,10 @@ Luu 4 playlist sach ban quyen (Epidemic Sound / Artlist / Pixabay / Suno Commerc
 - **Track 2 (SFX):** `-14 dB` den `-10 dB` | **KHONG** de dinh SFX de len am tiet dau cua tu khoa. Dat `Whoosh` truoc cau `0.15s`, dat `Boom` sau khi dut cau.
 - **Track 3 (BGM):** `-24 dB` den `-18 dB` | Bat **Sidechain Auto-Ducking** giam them `4–6 dB` khi Voice noi.
 - **Track 4 (Ambience):** `-32 dB` den `-28 dB`.
+
+## 4. Luật Chống Ồn (Anti-Clutter — Bảo vệ giọng `Achird`)
+Vì định dạng 3 lớp có sự kiện Overlay mới mỗi **1.5–3 giây**, bắt buộc tuân thủ:
+- **Tối đa `2` lớp SFX trùng cùng 1 thời điểm** (vd: 1 lớp chuyển động `Whoosh` + 1 lớp điểm nhấn `Boom/Pop`). Không chồng 3–4 tiếng cùng lúc.
+- **Tầng âm lượng phụ cho Overlay lặp nhiều:** Các tiếng `Pop` (`MAP_14`), `Tick` (`TIME_01/02`), `Draw` (`MAP_03`) kéo xuống **`-18 dB` đến `-16 dB`** để không lấn giọng nam trẻ miền Nam `Achird`.
+- **Không cắt ngang từ khóa:** Luôn đặt `Whoosh` trước câu `0.15s`, đặt `Boom` sau khi dứt câu hoặc vào khoảng nghỉ.
+- **Kho SFX cục bộ sạch bản quyền:** Lưu trực tiếp tại `Assets_Library/SFX/` (xem `Assets_Library/SFX/README_SFX_License.md`).

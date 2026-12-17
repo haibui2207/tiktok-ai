@@ -1,0 +1,433 @@
+{
+  "duration": 29.21,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.49,
+      "img": "texture",
+      "chip": "GÓC BÀN CŨ · RỐI & LẠNH",
+      "chip_bg": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 180,
+          "x1": 310,
+          "y0": 1235,
+          "y1": 1215,
+          "scale": 0.88,
+          "shake": true
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 920,
+          "x1": 790,
+          "y0": 1245,
+          "y1": 1240,
+          "scale": 0.72,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 3.49,
+      "end": 5.62,
+      "img": "hero",
+      "chip": "GIẢI PHÁP: DANYCASE 3MM",
+      "chip_bg": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 310,
+          "x1": 270,
+          "y0": 1215,
+          "y1": 1240,
+          "scale": 0.74
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 790,
+          "x1": 740,
+          "y0": 1240,
+          "y1": 1205,
+          "scale": 0.9,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 5.62,
+      "end": 8.67,
+      "img": "felt3mm",
+      "chip": "NỈ CÓ MỎNG KHÔNG?",
+      "chip_bg": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 270,
+          "x1": 330,
+          "y0": 1240,
+          "y1": 1210,
+          "scale": 0.86
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 740,
+          "x1": 780,
+          "y0": 1205,
+          "y1": 1240,
+          "scale": 0.74,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 8.67,
+      "end": 12.83,
+      "img": "felt3mm",
+      "chip": "DÀY 3MM · SIÊU MỀM MỊN",
+      "chip_bg": [
+        255,
+        198,
+        66,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 330,
+          "x1": 280,
+          "y0": 1210,
+          "y1": 1240,
+          "scale": 0.74
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 780,
+          "x1": 740,
+          "y0": 1240,
+          "y1": 1205,
+          "scale": 0.9,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 12.83,
+      "end": 15.11,
+      "img": "dots",
+      "chip": "CÓ BỊ TRƯỢT KHÔNG?",
+      "chip_bg": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 280,
+          "x1": 325,
+          "y0": 1240,
+          "y1": 1215,
+          "scale": 0.86
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 740,
+          "x1": 775,
+          "y0": 1205,
+          "y1": 1240,
+          "scale": 0.74,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 15.11,
+      "end": 18.57,
+      "img": "dots",
+      "chip": "CHẤM BI CHỐNG TRƯỢT",
+      "chip_bg": [
+        118,
+        224,
+        178,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_tired",
+          "x0": 325,
+          "x1": 270,
+          "y0": 1215,
+          "y1": 1240,
+          "scale": 0.72
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 775,
+          "x1": 730,
+          "y0": 1240,
+          "y1": 1205,
+          "scale": 0.9,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 18.57,
+      "end": 24.31,
+      "img": "colors",
+      "chip": "3 MÀU: XÁM SÁNG · XÁM · XÁM ĐEN",
+      "chip_bg": [
+        224,
+        232,
+        248,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_amazed",
+          "x0": 270,
+          "x1": 285,
+          "y0": 1240,
+          "y1": 1225,
+          "scale": 0.78
+        },
+        {
+          "pose": "c2_clean_colors",
+          "x0": 730,
+          "x1": 725,
+          "y0": 1205,
+          "y1": 1205,
+          "scale": 0.92,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 24.31,
+      "end": 26.94,
+      "img": "hero",
+      "chip": "CHỐT ĐƠN LIỀN!",
+      "chip_bg": [
+        255,
+        198,
+        66,
+        255
+      ],
+      "balls": [
+        {
+          "pose": "c2_messy_amazed",
+          "x0": 285,
+          "x1": 340,
+          "y0": 1225,
+          "y1": 1195,
+          "scale": 0.92
+        },
+        {
+          "pose": "c2_clean_colors",
+          "x0": 725,
+          "x1": 770,
+          "y0": 1205,
+          "y1": 1235,
+          "scale": 0.78,
+          "phase": 1.6
+        }
+      ]
+    },
+    {
+      "start": 26.94,
+      "end": 29.21,
+      "img": "hero",
+      "chip": "CHỌN SIZE CHUẨN NGAY",
+      "chip_bg": [
+        255,
+        118,
+        48,
+        255
+      ],
+      "cta": true,
+      "balls": [
+        {
+          "pose": "c2_messy_amazed",
+          "x0": 340,
+          "x1": 300,
+          "y0": 1195,
+          "y1": 1230,
+          "scale": 0.78
+        },
+        {
+          "pose": "c2_clean_smug",
+          "x0": 770,
+          "x1": 740,
+          "y0": 1235,
+          "y1": 1205,
+          "scale": 0.9,
+          "phase": 1.6
+        }
+      ]
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "speaker": "GÓC BÀN CŨ",
+      "speaker_color": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "text": "Bàn làm việc của tui vừa lạnh tay vừa trượt chuột, dây nhợ rối nùi phát chán!"
+    },
+    {
+      "start": 3.49,
+      "end": 4.99,
+      "speaker": "SETUP GỌN",
+      "speaker_color": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "text": "Vậy trải ngay tấm lót bàn nỉ DANYCASE này đi."
+    },
+    {
+      "start": 5.62,
+      "end": 8.17,
+      "speaker": "GÓC BÀN CŨ",
+      "speaker_color": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "text": "Ủa nỉ có mỏng dính không đó?"
+    },
+    {
+      "start": 8.67,
+      "end": 12.53,
+      "speaker": "SETUP GỌN",
+      "speaker_color": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "text": "Dày 3mm siêu mềm mịn nha, tì tay êm ru, dễ cuộn gọn nữa."
+    },
+    {
+      "start": 12.83,
+      "end": 14.54,
+      "speaker": "GÓC BÀN CŨ",
+      "speaker_color": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "text": "Thế có bị chạy lung tung khi rê chuột không?"
+    },
+    {
+      "start": 15.11,
+      "end": 18.22,
+      "speaker": "SETUP GỌN",
+      "speaker_color": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "text": "Lật dưới xem nè, nguyên dàn hạt chấm bi chống trượt bám chặt mặt bàn."
+    },
+    {
+      "start": 18.57,
+      "end": 23.9,
+      "speaker": "SETUP GỌN",
+      "speaker_color": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "text": "Có 3 màu xám sáng, xám, với xám đen cho bạn chọn."
+    },
+    {
+      "start": 24.31,
+      "end": 26.53,
+      "speaker": "GÓC BÀN CŨ",
+      "speaker_color": [
+        222,
+        182,
+        146,
+        255
+      ],
+      "text": "Đẹp xỉu luôn, chốt ngay một tấm!"
+    },
+    {
+      "start": 26.94,
+      "end": 29.21,
+      "speaker": "SETUP GỌN",
+      "speaker_color": [
+        122,
+        196,
+        255,
+        255
+      ],
+      "text": "Bấm giỏ hàng bên dưới để chọn size chuẩn cho bàn bạn nhé."
+    }
+  ],
+  "sfx": [
+    [
+      "CHR_01_huh_pop.wav",
+      0.2,
+      0.3
+    ],
+    [
+      "MAP_12_whoosh.wav",
+      3.45,
+      0.3
+    ],
+    [
+      "MAP_14_pop.wav",
+      8.62,
+      0.28
+    ],
+    [
+      "MAP_12_whoosh.wav",
+      15.05,
+      0.3
+    ],
+    [
+      "MAP_14_pop.wav",
+      18.52,
+      0.28
+    ],
+    [
+      "MAP_18_ding.wav",
+      24.28,
+      0.35
+    ],
+    [
+      "MAP_18_ding.wav",
+      26.9,
+      0.3
+    ]
+  ]
+}
