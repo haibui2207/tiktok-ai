@@ -29,16 +29,20 @@ Affiliate_Brain/Affiliate_Videos/AFF_<Ten_SP_Ngan>/
     └── sfx/                                   # SFX đã ghép vào video
 ```
 
-### Bước 2 — Trích xuất thông tin & hình ảnh từ link TikTok Shop
-- Mở/đọc dữ liệu từ link TikTok Shop, tải **các ảnh cần thiết** vào `assets/scenes/` (ưu tiên: ảnh tổng thể hero, ảnh cận chất liệu/công năng, ảnh bảng màu/phân loại, ảnh mặt dưới/chi tiết ăn tiền, ảnh kích thước).
+### Bước 2 — Trích xuất thông tin & ẢNH SẢN PHẨM THẬT (CỔNG CHẶN BẮT BUỘC #1)
+- Mở/đọc dữ liệu từ link TikTok Shop, tải **các ảnh sản phẩm thật cần thiết** vào `assets/scenes/` (ưu tiên: ảnh tổng thể hero, ảnh cận chất liệu/công năng, ảnh bảng màu/phân loại, ảnh mặt dưới/chi tiết ăn tiền, ảnh kích thước).
 - Ghi toàn bộ dữ liệu vào **`thong-tin-san-pham.txt`** theo mẫu chuẩn:
   - `Link TikTok Shop:` (giữ nguyên URL gốc để lấy link affiliate)
   - `Tên sản phẩm / Thương hiệu / Xuất xứ:`
   - `Phân loại (màu sắc, kích thước, phiên bản):`
+  - `Giá bán / Đánh giá / Lượt bán:` (ưu tiên ảnh chụp/dữ liệu trực tiếp từ TikTok Shop, **KHÔNG** lấy số cũ từ trang theo dõi giá bên thứ ba mà không ghi rõ cảnh báo)
   - `Thông số nổi bật & công dụng chính:`
   - `Mô tả tóm tắt:`
-  - `Nhận xét thực tế & góc khai thác (ưu điểm, lưu ý, nỗi đau khách hay gặp):` (để viết thoại tự nhiên, không phóng đại/sai sự thật)
-- *Lưu ý kỹ thuật:* Nếu TikTok Shop chặn đọc tự động hoặc captcha, báo ngắn gọn đúng phần bị chặn và xin ảnh chụp màn hình/mô tả cần bổ sung — không bịa thông số hay đánh giá giả.
+  - `Nhận xét thực tế & góc khai thác (ưu điểm, lưu ý, nỗi đau khách hay gặp):`
+- **CỔNG CHẶN ẢNH SẢN PHẨM THẬT (`NO REAL IMAGE = FULL STOP`):**
+  - Nếu **KHÔNG** có ảnh sản phẩm thật (chưa tải được từ link và người dùng chưa cung cấp vào `assets/scenes/`): **DỪNG TOÀN BỘ** — **CẤM** viết kịch bản, **CẤM** tạo ảnh Ball, **CẤM** tạo voiceover, **CẤM** dựng ảnh hay render video.
+  - **TUYỆT ĐỐI CẤM** tự ý vẽ/tạo ảnh sản phẩm ảo bằng AI để thay thế ảnh thật. Mọi ảnh sản phẩm trong video bắt buộc do trợ lý tải từ nguồn thật hoặc do người dùng cung cấp.
+  - Báo ngắn gọn lý do chưa lấy được ảnh/thông tin và chờ người dùng thả ảnh thật vào `assets/scenes/` rồi mới đi tiếp sang Bước 3.
 
 ### Bước 3 — Đề xuất Kịch bản & CỔNG XÁC NHẬN BẮT BUỘC (`Hard Gate`)
 - **KHÔNG** dùng khuôn kịch bản cố định của video trước. Dựa trên dữ liệu thật trong `thong-tin-san-pham.txt`, viết **2–3 phương án kịch bản khác nhau** (khác nhau về hook, góc khai thác, giọng điệu và xoay vòng style theo `affiliate_format_rotation_standard.md` — không lặp cùng 1 style quá 2 video liên tiếp).
