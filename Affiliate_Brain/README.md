@@ -18,7 +18,6 @@ Toàn bộ file media nặng (ảnh sản phẩm, Ball tách nền, voice, SFX, 
   - `assets/` (`scenes/`, `balls/`, `overlays/`) và `audio/` (`voice/`, `sfx/`).
 - **`Assets_Library/`**: Kho `SFX/` sạch bản quyền và `Shared_Assets/` dùng lại.
 - **`Production_Logs/`**: Log tiến độ, log chống trùng lặp sản phẩm/style.
-- **`Archive/Lich_Su_Cu/`**: Lưu trữ an toàn dữ liệu lịch sử cũ (`001/`, `Balls_Co_Dai/`).
 
 ## Quy ước đặt tên
 - Thư mục video affiliate: `AFF_<Ten_SP_Ngan>/`
