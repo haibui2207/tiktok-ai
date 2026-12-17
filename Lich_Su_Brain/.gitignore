@@ -1,0 +1,24 @@
+# Bo qua toan bo file media/video/audio nang (luu tren Google Drive)
+**/assets/
+**/exports/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.wav
+*.mp3
+*.aac
+*.prproj
+*.aep
+*.psd
+*.zip
+*.rar
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
