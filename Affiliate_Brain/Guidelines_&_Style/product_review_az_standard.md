@@ -11,11 +11,11 @@ Người dùng chỉ cần gửi **link sản phẩm TikTok Shop** (có thể k�
 
 ## 2. Quy trình 6 Bước từ A–Z
 
-### Bước 1 — Tạo thư mục riêng cho sản phẩm
-Tạo ngay `Affiliate_Brain/Affiliate_Videos/AFF_<Ten_SP_Ngan>/` gồm:
+### Bước 1 — Tạo thư mục riêng cho sản phẩm (có prefix thứ tự `#NNN`)
+Kiểm tra số `#NNN` lớn nhất hiện có trong `Affiliate_Brain/Affiliate_Videos/`, tăng lên `+1` (format 3 chữ số: `#001`, `#002`, `#003`...), rồi tạo ngay `Affiliate_Brain/Affiliate_Videos/#NNN_AFF_<Ten_SP_Ngan>/` gồm:
 ```text
-Affiliate_Brain/Affiliate_Videos/AFF_<Ten_SP_Ngan>/
-├── Review_<Ten_SP_Ngan>_FINAL_1080x1920.mp4   # Video thành phẩm (ĐẶT BÊN NGOÀI)
+Affiliate_Brain/Affiliate_Videos/#NNN_AFF_<Ten_SP_Ngan>/
+├── AFF_<Ten_SP_Ngan>_FINAL_1080x1920.mp4      # Video thành phẩm (ĐẶT BÊN NGOÀI)
 ├── thong-tin-san-pham.txt                     # Link TikTok Shop + toàn bộ thông tin & nhận xét
 ├── script.md                                  # Kịch bản chi tiết từng cảnh + lời thoại + CTA
 ├── prompts.md                                 # Prompt tạo bộ Ball / cảnh đúng ngữ cảnh

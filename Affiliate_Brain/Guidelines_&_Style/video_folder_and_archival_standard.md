@@ -5,7 +5,9 @@
 ---
 
 ## 1. Nguyên tắc Cốt lõi
-1. **Mỗi video = 1 thư mục riêng** đặt trong `Affiliate_Brain/Affiliate_Videos/<Ma_Video>/` (ví dụ: `002/`, `Demo_Affiliate_Danycase/`).
+1. **Mỗi video = 1 thư mục riêng có prefix thứ tự `#NNN`** đặt trong `Affiliate_Brain/Affiliate_Videos/#NNN_AFF_<Ten_SP_Ngan>/` (ví dụ: `#001_AFF_Danycase_DeskMat/`, `#002_AFF_Bimcare_ChongTrom/`, `#003_AFF_TaiNghe_A12ProMax/`).
+   - Trước khi tạo thư mục sản phẩm mới, **bắt buộc** kiểm tra số `#NNN` lớn nhất hiện có trong `Affiliate_Videos/` và tăng lên `+1` (format 3 chữ số: `#001`, `#002`, ..., `#010`, `#100`) để Finder/Git sắp xếp đúng thứ tự thời gian tạo, không bị xáo trộn theo alphabet.
+   - Riêng thư mục mẫu giữ nguyên tên `_TEMPLATE_Affiliate/` (không đánh số `#NNN`).
 2. **Video thành phẩm đặt ngay ở ngoài cùng** (thư mục gốc của video đó) để mở và đăng ngay, không giấu sâu trong thư mục con.
 3. **Lưu đầy đủ toàn bộ asset & file nguồn trung gian** để lần chỉnh sửa/chạy lại sau KHÔNG bao giờ phải tạo lại từ đầu (nhất là kịch bản, prompt, voice, phụ đề mốc thời gian, script dựng).
 4. **Asset dùng chung** (như bộ `Ball_*` hoặc `SFX_*` tái sử dụng được cho nhiều tập) có thể copy vào `assets/balls/` hoặc `audio/sfx/` của video để tự chứa (`self-contained`), đồng thời vẫn lưu bản gốc chuẩn trong `Assets_Library/` và cập nhật chỉ mục.
