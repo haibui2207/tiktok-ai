@@ -1,0 +1,32 @@
+# Secrets & OAuth tokens (NEVER commit!)
+.env
+.env.*
+!.env.example
+tiktok_tokens.json
+*.token
+*.pem
+*.key
+
+# macOS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary build & QA artifacts
+build/
+tmp/
+cache/
+*_mixed.wav
+qa_*.jpg
+
+# Large media files (keep docs/scripts tracked in Git)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp

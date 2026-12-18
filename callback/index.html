@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok OAuth Callback</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 680px; margin: 60px auto; padding: 0 20px; background: #0f172a; color: #f8fafc; }
+    .card { background: #1e293b; border-radius: 14px; padding: 24px; border: 1px solid #334155; }
+    input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #e2e8f0; box-sizing: border-box; font-size: 13px; margin: 12px 0; }
+    button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Xác thực TikTok hoàn tất</h2>
+    <p>Copy đường dẫn bên dưới và dán lại vào Terminal để hoàn tất lưu token trên máy Mac (trang này không gửi dữ liệu đi đâu cả):</p>
+    <input id="urlBox" type="text" readonly />
+    <button onclick="copyUrl()">Copy URL</button>
+    <span id="msg" style="margin-left:10px;color:#4ade80;"></span>
+  </div>
+  <script>
+    document.getElementById('urlBox').value = window.location.href;
+    function copyUrl() {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        document.getElementById('msg').textContent = 'Đã copy!';
+      });
+    }
+  </script>
+</body>
+</html>
